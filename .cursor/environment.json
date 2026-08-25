@@ -1,0 +1,4 @@
+{
+  "name": "legal-templates",
+  "install": "bash .cursor/install.sh"
+}

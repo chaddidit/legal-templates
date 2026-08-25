@@ -1,0 +1,5 @@
+# Python dependencies for the legal-templates tooling.
+#
+# scripts/fetch_templates.py uses only the standard library.
+# scripts/convert_docx.py requires python-docx to read the .docx originals.
+python-docx==1.2.0
